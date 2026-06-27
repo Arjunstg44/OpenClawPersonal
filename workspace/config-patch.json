@@ -1,0 +1,39 @@
+[
+  {
+    "path": "models.providers.lmstudio",
+    "value": {
+      "baseUrl": "http://10.0.0.234:8000/v1",
+      "contextWindow": 8192,
+      "contextTokens": 8192,
+      "maxTokens": 8192,
+      "models": [
+        {
+          "name": "qwen/qwen3.5-9b",
+          "id": "qwen/qwen3.5-9b",
+          "contextWindow": 8192,
+          "contextTokens": 8192,
+          "maxTokens": 8192
+        },
+        {
+          "name": "openai/gpt-5.4-mini",
+          "id": "openai/gpt-5.4-mini",
+          "contextWindow": 128000,
+          "contextTokens": 128000,
+          "maxTokens": 16384
+        }
+      ]
+    },
+    "replace": true
+  },
+  {
+    "path": "agents.defaults.model.primary",
+    "value": "openai/gpt-5.4-mini"
+  },
+  {
+    "path": "agents.defaults.models[\"openai/gpt-5.4-mini\"]",
+    "value": {
+      "alias": "gpt-5.4-mini"
+    },
+    "replace": true
+  }
+]

@@ -1,0 +1,29 @@
+# ==========================================
+# OpenClaw Local Workspace Gitignore
+# ==========================================
+
+# 1. Block all node_modules entirely (anywhere in the directory tree)
+**/node_modules/
+node_modules/
+
+# 2. Block package manager caches, lockfiles, and project build sandboxes
+npm/
+.npm/
+.yarn/
+.pnpm-store/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# 3. Block platform/engine caches and runtime files
+.cache/
+.openclaw/cache/
+*.log
+logs/
+.env
+.env.*
+!.env.example
+
+# 4. OS specific junk
+.DS_Store
+Thumbs.db

@@ -1,0 +1,67 @@
+{
+  "generatedBy": "openclaw-plugin-model-catalog-v1",
+  "providers": {
+    "openai": {
+      "baseUrl": "https://api.openai.com/v1",
+      "models": [
+        {
+          "id": "gpt-5.5",
+          "name": "GPT-5.5",
+          "api": "openai-chatgpt-responses",
+          "baseUrl": "https://chatgpt.com/backend-api/codex",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "cost": {
+            "input": 5,
+            "output": 30,
+            "cacheRead": 0.5,
+            "cacheWrite": 0
+          },
+          "contextWindow": 272000,
+          "contextTokens": 272000,
+          "maxTokens": 128000,
+          "mediaInput": {
+            "image": {
+              "maxSidePx": 6000,
+              "preferredSidePx": 2048,
+              "tokenMode": "detail"
+            }
+          }
+        },
+        {
+          "id": "gpt-5.4-mini",
+          "name": "GPT-5.4-Mini",
+          "api": "openai-chatgpt-responses",
+          "baseUrl": "https://chatgpt.com/backend-api/codex",
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "cost": {
+            "input": 0.75,
+            "output": 4.5,
+            "cacheRead": 0.075,
+            "cacheWrite": 0
+          },
+          "contextWindow": 272000,
+          "contextTokens": 272000,
+          "maxTokens": 128000,
+          "mediaInput": {
+            "image": {
+              "maxSidePx": 2048,
+              "preferredSidePx": 2048,
+              "tokenMode": "detail"
+            }
+          }
+        }
+      ],
+      "auth": "api-key",
+      "api": "openai-completions",
+      "apiKey": "OPENAI_API_KEY"
+    }
+  }
+}

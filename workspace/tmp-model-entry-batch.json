@@ -1,0 +1,1 @@
+[{"path":"agents.defaults.models[\"lmstudio/qwen/qwen3.5-9b\"]","value":{"alias":"qwen3.5-9b","contextTokens":8192,"maxTokens":8192},"replace":true}]
