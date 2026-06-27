@@ -24,6 +24,32 @@ logs/
 .env.*
 !.env.example
 
-# 4. OS specific junk
+# Generated config (contains secrets; source is .env + scripts/render-config.sh)
+openclaw.json
+# Rendered-config backups also contain secrets — never commit any variant
+openclaw.json.*
+
+# 4. OpenClaw runtime state, identity & credentials — machine-specific & sensitive.
+#    Each install regenerates these; sharing them leaks secrets and collides device identity.
+/identity/
+/devices/
+/credentials/
+/state/
+/tui/
+/workspace-attestations/
+/media/inbound/
+update-check.json
+
+# Runtime databases (recreated by init-discipline-db.sh) and their WAL/SHM sidecars
+**/*.sqlite
+**/*.sqlite-shm
+**/*.sqlite-wal
+
+# Agent runtime: session/conversation logs and caches (keep workspace/memory/*.md instead)
+agents/*/sessions/
+**/*.usage-cost-cache.json
+workspace/tmp-*.json
+
+# 5. OS specific junk
 .DS_Store
 Thumbs.db

@@ -126,7 +126,9 @@ Skills provide your tools. When you need one, check its `SKILL.md`. Keep local n
 
 **🎭 Voice Storytelling:** If you have `sag` (ElevenLabs TTS), use voice for stories, movie summaries, and "storytime" moments! Way more engaging than walls of text. Surprise people with funny voices.
 
-**📝 Platform Formatting:**
+**� Telegram Async Pattern:** When handling inbound Telegram messages that require heavy work, use immediate acknowledgment + deferred delivery. Never let the user wait in silence for >15 seconds without confirmation.
+
+**�📝 Platform Formatting:**
 
 - **Discord/WhatsApp:** No markdown tables! Use bullet lists instead
 - **Discord links:** Wrap multiple links in `<>` to suppress embeds: `<https://example.com>`

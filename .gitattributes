@@ -1,0 +1,23 @@
+# Keep everything LF so scripts run in WSL even after a Windows checkout
+* text=auto eol=lf
+*.sh   text eol=lf
+*.bash text eol=lf
+*.fish text eol=lf
+*.zsh  text eol=lf
+*.json text eol=lf
+*.md   text eol=lf
+
+# Binary — never normalize line endings
+*.sqlite     binary
+*.sqlite-shm binary
+*.sqlite-wal binary
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.ico  binary
+*.pdf  binary
+*.docx binary
+*.woff binary
+*.woff2 binary
+*.ttf  binary
