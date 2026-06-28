@@ -1,0 +1,81 @@
+# ==========================================
+# OpenClaw Local Workspace Gitignore
+# ==========================================
+
+# 1. Block all node_modules entirely (anywhere in the directory tree)
+**/node_modules/
+node_modules/
+
+# 2. Block package manager caches, lockfiles, and project build sandboxes
+npm/
+.npm/
+.yarn/
+.pnpm-store/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# 3. Block platform/engine caches and runtime files
+.cache/
+.openclaw/cache/
+*.log
+logs/
+.env
+.env.*
+!.env.example
+
+# Generated config (contains secrets; source is .env + scripts/render-config.sh)
+openclaw.json
+# Rendered-config backups also contain secrets — never commit any variant
+openclaw.json.*
+.openclaw/agents/main/sessions/
+
+# 4. OpenClaw runtime state, identity & credentials — machine-specific & sensitive.
+#    Each install regenerates these; sharing them leaks secrets and collides device identity.
+/identity/
+/devices/
+/credentials/
+/state/
+/tui/
+/workspace-attestations/
+/media/inbound/
+update-check.json
+
+
+# Runtime databases (recreated by init-discipline-db.sh) and their WAL/SHM sidecars
+**/*.sqlite
+**/*.sqlite-shm
+**/*.sqlite-wal
+
+# Ignore vendored node binaries and vscode server runtime
+.openclaw/tools/node*
+.vscode-server/
+.cache/
+.conda/
+.npm/
+.landscape/
+miniconda3/
+.vscode-server/
+
+# Agent runtime: session/conversation logs and caches (keep workspace/memory/*.md instead)
+agents/*/sessions/
+**/*.usage-cost-cache.json
+workspace/tmp-*.json
+
+# 5. OS specific junk
+.DS_Store
+Thumbs.db
+
+
+.openclaw/npm/
+.openclaw/logs/
+.openclaw/memory/
+.openclaw/plugin-state/
+.openclaw/tasks/
+
+
+# Node package locks inside local temp plugin installs
+package-lock.json
+
+# SECURITY: Ignore active environment credential files
+.env
