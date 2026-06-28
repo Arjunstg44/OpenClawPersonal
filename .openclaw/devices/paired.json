@@ -1,0 +1,83 @@
+{
+  "17c1a16a7a7375b7261bd6ecb478ef134e729af354f4690eb815ee5fddceb71d": {
+    "deviceId": "17c1a16a7a7375b7261bd6ecb478ef134e729af354f4690eb815ee5fddceb71d",
+    "publicKey": "dZT0XwG5HMg-fEt0V1-jKmEYBmLjDj9-3OuYratM7fw",
+    "platform": "linux",
+    "clientId": "cli",
+    "clientMode": "cli",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.pairing",
+      "operator.admin"
+    ],
+    "approvedScopes": [
+      "operator.pairing",
+      "operator.admin"
+    ],
+    "tokens": {
+      "operator": {
+        "token": "EfStwJOotnmSXbY_Pu2Be6yQGzgKf-A_cI2yqbV8gks",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.pairing",
+          "operator.read",
+          "operator.write"
+        ],
+        "createdAtMs": 1782596280512,
+        "rotatedAtMs": 1782596285792
+      }
+    },
+    "createdAtMs": 1782596280511,
+    "approvedAtMs": 1782596285792
+  },
+  "808c189d9550d1ff472a7159dbe28b8408378305aa5098c4df59d496df5a22a2": {
+    "deviceId": "808c189d9550d1ff472a7159dbe28b8408378305aa5098c4df59d496df5a22a2",
+    "publicKey": "ul_SDVeCyPD12zg-MuP0OFPD97IRdl8DbRj_gNcwLVo",
+    "displayName": "Windows Node (DESKTOP-VVK7CS8)",
+    "platform": "windows",
+    "clientId": "cli",
+    "clientMode": "cli",
+    "role": "operator",
+    "roles": [
+      "operator",
+      "node"
+    ],
+    "scopes": [
+      "operator.admin",
+      "operator.read",
+      "operator.write"
+    ],
+    "approvedScopes": [
+      "operator.admin",
+      "operator.read",
+      "operator.write"
+    ],
+    "tokens": {
+      "operator": {
+        "token": "B_Qx2Usno0OtTgrZwm7TVn2oiyyJGG5-4DBCQrhYHhA",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.read",
+          "operator.write"
+        ],
+        "createdAtMs": 1782596280632,
+        "rotatedAtMs": 1782596300583,
+        "lastUsedAtMs": 1782600404767
+      },
+      "node": {
+        "token": "4NvQJuE12ZjtDrLSE-uUsScia0mkicC-ws7o-NcUjcg",
+        "role": "node",
+        "scopes": [],
+        "createdAtMs": 1782596288818,
+        "lastUsedAtMs": 1782600405105
+      }
+    },
+    "createdAtMs": 1782596280631,
+    "approvedAtMs": 1782596300583
+  }
+}

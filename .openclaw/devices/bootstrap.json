@@ -1,0 +1,23 @@
+{
+  "1QQtwP7s_GLaNn20czOzXfHrNl9flBIwENulGrMJ0cU": {
+    "token": "1QQtwP7s_GLaNn20czOzXfHrNl9flBIwENulGrMJ0cU",
+    "ts": 1782596278687,
+    "profile": {
+      "roles": [
+        "node",
+        "operator"
+      ],
+      "scopes": [
+        "operator.approvals",
+        "operator.read",
+        "operator.talk.secrets",
+        "operator.write"
+      ]
+    },
+    "redeemedProfile": {
+      "roles": [],
+      "scopes": []
+    },
+    "issuedAtMs": 1782596278687
+  }
+}

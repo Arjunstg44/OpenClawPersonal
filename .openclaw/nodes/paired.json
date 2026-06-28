@@ -1,0 +1,59 @@
+{
+  "808c189d9550d1ff472a7159dbe28b8408378305aa5098c4df59d496df5a22a2": {
+    "nodeId": "808c189d9550d1ff472a7159dbe28b8408378305aa5098c4df59d496df5a22a2",
+    "token": "ePFI3fANvC4VC0nUWvNlfOTv-643xwdVhfDbvPN5ZCM",
+    "displayName": "Windows Node (DESKTOP-VVK7CS8)",
+    "platform": "windows",
+    "version": "0.6.3",
+    "deviceFamily": "Windows",
+    "caps": [
+      "system",
+      "canvas",
+      "screen",
+      "camera",
+      "location",
+      "tts",
+      "stt",
+      "device",
+      "browser"
+    ],
+    "commands": [
+      "system.notify",
+      "system.run",
+      "system.run.prepare",
+      "system.which",
+      "system.execApprovals.get",
+      "system.execApprovals.set",
+      "canvas.present",
+      "canvas.hide",
+      "canvas.navigate",
+      "canvas.eval",
+      "canvas.snapshot",
+      "canvas.a2ui.push",
+      "canvas.a2ui.pushJSONL",
+      "canvas.a2ui.reset",
+      "canvas.a2ui.dump",
+      "canvas.caps",
+      "screen.snapshot",
+      "screen.record",
+      "camera.list",
+      "camera.snap",
+      "camera.clip",
+      "location.get",
+      "tts.speak",
+      "stt.transcribe",
+      "stt.listen",
+      "stt.status",
+      "device.info",
+      "device.status",
+      "browser.proxy"
+    ],
+    "permissions": {
+      "camera.capture": true,
+      "screen.record": true
+    },
+    "createdAtMs": 1782596305234,
+    "approvedAtMs": 1782596305234,
+    "lastConnectedAtMs": 1782600405128
+  }
+}

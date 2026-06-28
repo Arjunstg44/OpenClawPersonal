@@ -1,0 +1,52 @@
+{
+  "288bf3ce-acb0-48c2-a1c7-14d4a5e19117": {
+    "requestId": "288bf3ce-acb0-48c2-a1c7-14d4a5e19117",
+    "nodeId": "808c189d9550d1ff472a7159dbe28b8408378305aa5098c4df59d496df5a22a2",
+    "displayName": "Windows Node (DESKTOP-VVK7CS8)",
+    "platform": "windows",
+    "version": "0.6.3",
+    "deviceFamily": "Windows",
+    "caps": [
+      "system",
+      "canvas",
+      "screen",
+      "camera",
+      "location",
+      "device",
+      "browser"
+    ],
+    "commands": [
+      "system.notify",
+      "system.run",
+      "system.run.prepare",
+      "system.which",
+      "system.execApprovals.get",
+      "system.execApprovals.set",
+      "canvas.present",
+      "canvas.hide",
+      "canvas.navigate",
+      "canvas.eval",
+      "canvas.snapshot",
+      "canvas.a2ui.push",
+      "canvas.a2ui.pushJSONL",
+      "canvas.a2ui.reset",
+      "canvas.a2ui.dump",
+      "canvas.caps",
+      "screen.snapshot",
+      "screen.record",
+      "camera.list",
+      "camera.snap",
+      "camera.clip",
+      "location.get",
+      "device.info",
+      "device.status",
+      "browser.proxy"
+    ],
+    "permissions": {
+      "camera.capture": true,
+      "screen.record": true
+    },
+    "silent": false,
+    "ts": 1782600405122
+  }
+}

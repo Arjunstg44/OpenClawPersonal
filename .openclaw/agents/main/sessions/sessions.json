@@ -1,0 +1,789 @@
+{
+  "agent:main:main": {
+    "sessionId": "fc18b55f-a204-4cde-bc78-69b5ae403dfe",
+    "updatedAt": 1782662103166,
+    "sessionStartedAt": 1782660380876,
+    "lastInteractionAt": 1782662034332,
+    "systemSent": true,
+    "abortedLastRun": false,
+    "usageFamilyKey": "agent:main:main",
+    "usageFamilySessionIds": [
+      "f4b252a6-eecc-4d77-9234-9298fb5017ea",
+      "fc18b55f-a204-4cde-bc78-69b5ae403dfe"
+    ],
+    "chatType": "direct",
+    "route": {
+      "channel": "webchat"
+    },
+    "deliveryContext": {
+      "channel": "webchat"
+    },
+    "lastChannel": "webchat",
+    "origin": {
+      "label": "OpenClaw Windows Tray",
+      "provider": "webchat",
+      "surface": "webchat",
+      "chatType": "direct"
+    },
+    "sessionFile": "/home/openclaw/.openclaw/agents/main/sessions/fc18b55f-a204-4cde-bc78-69b5ae403dfe.jsonl",
+    "compactionCount": 0,
+    "skillsSnapshot": {
+      "skills": [
+        {
+          "name": "browser-automation"
+        },
+        {
+          "name": "canvas"
+        },
+        {
+          "name": "diagram-maker"
+        },
+        {
+          "name": "healthcheck"
+        },
+        {
+          "name": "meme-maker",
+          "requiredEnv": []
+        },
+        {
+          "name": "node-connect"
+        },
+        {
+          "name": "node-inspect-debugger",
+          "requiredEnv": []
+        },
+        {
+          "name": "notion",
+          "primaryEnv": "NOTION_API_TOKEN",
+          "requiredEnv": []
+        },
+        {
+          "name": "openai-whisper-api",
+          "primaryEnv": "OPENAI_API_KEY",
+          "requiredEnv": [
+            "OPENAI_API_KEY"
+          ]
+        },
+        {
+          "name": "python-debugpy",
+          "requiredEnv": []
+        },
+        {
+          "name": "skill-creator"
+        },
+        {
+          "name": "spike"
+        },
+        {
+          "name": "taskflow"
+        },
+        {
+          "name": "taskflow-inbox-triage"
+        },
+        {
+          "name": "tmux",
+          "requiredEnv": []
+        },
+        {
+          "name": "weather",
+          "requiredEnv": []
+        }
+      ],
+      "version": 0,
+      "promptRef": {
+        "version": 1,
+        "algorithm": "sha256",
+        "hash": "375041d34d93f2c4081f685804fa7bd228a4e91bf9d74c7edef0099647aa6f71",
+        "bytes": 5055
+      }
+    },
+    "status": "done",
+    "startedAt": 1782662034561,
+    "modelProvider": "openai-codex",
+    "model": "gpt-5.4-mini",
+    "contextTokens": 272000,
+    "systemPromptReport": {
+      "source": "run",
+      "generatedAt": 1782662034624,
+      "sessionId": "fc18b55f-a204-4cde-bc78-69b5ae403dfe",
+      "sessionKey": "agent:main:main",
+      "provider": "openai-codex",
+      "model": "gpt-5.4-mini",
+      "workspaceDir": "/home/openclaw/.openclaw/workspace",
+      "systemPrompt": {
+        "chars": 11460,
+        "projectContextChars": 0,
+        "nonProjectContextChars": 11460,
+        "hash": "c4d1f77c8bae99928524f5051bfdf51005387a40dfe6057019a35a9b419754e3"
+      },
+      "injectedWorkspaceFiles": [
+        {
+          "name": "AGENTS.md",
+          "path": "/home/openclaw/.openclaw/workspace/AGENTS.md",
+          "missing": false,
+          "rawChars": 8048,
+          "injectedChars": 8048,
+          "truncated": false
+        },
+        {
+          "name": "SOUL.md",
+          "path": "/home/openclaw/.openclaw/workspace/SOUL.md",
+          "missing": false,
+          "rawChars": 4949,
+          "injectedChars": 4949,
+          "truncated": false
+        },
+        {
+          "name": "TOOLS.md",
+          "path": "/home/openclaw/.openclaw/workspace/TOOLS.md",
+          "missing": false,
+          "rawChars": 910,
+          "injectedChars": 910,
+          "truncated": false
+        },
+        {
+          "name": "IDENTITY.md",
+          "path": "/home/openclaw/.openclaw/workspace/IDENTITY.md",
+          "missing": false,
+          "rawChars": 693,
+          "injectedChars": 693,
+          "truncated": false
+        },
+        {
+          "name": "USER.md",
+          "path": "/home/openclaw/.openclaw/workspace/USER.md",
+          "missing": false,
+          "rawChars": 1976,
+          "injectedChars": 1976,
+          "truncated": false
+        },
+        {
+          "name": "HEARTBEAT.md",
+          "path": "/home/openclaw/.openclaw/workspace/HEARTBEAT.md",
+          "missing": false,
+          "rawChars": 151,
+          "injectedChars": 0,
+          "truncated": false
+        },
+        {
+          "name": "MEMORY.md",
+          "path": "/home/openclaw/.openclaw/workspace/MEMORY.md",
+          "missing": false,
+          "rawChars": 372,
+          "injectedChars": 0,
+          "truncated": false
+        }
+      ],
+      "skills": {
+        "promptChars": 5053,
+        "hash": "061e243d76f8cce1c5f18306e6e60c70e0381be67d3d98c3e6392b97b842a60e",
+        "entries": [
+          {
+            "name": "browser-automation",
+            "blockChars": 324
+          },
+          {
+            "name": "canvas",
+            "blockChars": 281
+          },
+          {
+            "name": "diagram-maker",
+            "blockChars": 284
+          },
+          {
+            "name": "healthcheck",
+            "blockChars": 296
+          },
+          {
+            "name": "meme-maker",
+            "blockChars": 269
+          },
+          {
+            "name": "node-connect",
+            "blockChars": 299
+          },
+          {
+            "name": "node-inspect-debugger",
+            "blockChars": 295
+          },
+          {
+            "name": "notion",
+            "blockChars": 290
+          },
+          {
+            "name": "openai-whisper-api",
+            "blockChars": 293
+          },
+          {
+            "name": "python-debugpy",
+            "blockChars": 283
+          },
+          {
+            "name": "skill-creator",
+            "blockChars": 277
+          },
+          {
+            "name": "spike",
+            "blockChars": 269
+          },
+          {
+            "name": "taskflow",
+            "blockChars": 299
+          },
+          {
+            "name": "taskflow-inbox-triage",
+            "blockChars": 309
+          },
+          {
+            "name": "tmux",
+            "blockChars": 287
+          },
+          {
+            "name": "weather",
+            "blockChars": 284
+          }
+        ]
+      },
+      "tools": {
+        "listChars": 0,
+        "schemaChars": 60,
+        "entries": [
+          {
+            "name": "cron",
+            "summaryChars": 3610,
+            "summaryHash": "262e6a7b421538d13ca6d79fc14616de3ea0c24fde8b050d6fa1652fe991e5c5",
+            "schemaChars": 0,
+            "schemaHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+            "propertiesCount": null
+          },
+          {
+            "name": "image_generate",
+            "summaryChars": 392,
+            "summaryHash": "57b16a66f72edadb1640a608d9f2761fd8d237e124b275d16d74356df5d95c8b",
+            "schemaChars": 0,
+            "schemaHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+            "propertiesCount": null
+          },
+          {
+            "name": "video_generate",
+            "summaryChars": 231,
+            "summaryHash": "5687c06e790e0aa0dc7b14d72f33407b8c6443da755aaf7b68902253fb83cb3e",
+            "schemaChars": 0,
+            "schemaHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+            "propertiesCount": null
+          },
+          {
+            "name": "sessions_list",
+            "summaryChars": 135,
+            "summaryHash": "c7e411ae02e3adff5504aaee48f02d262a8abb9152558a3172aae289e3b05faf",
+            "schemaChars": 0,
+            "schemaHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+            "propertiesCount": null
+          },
+          {
+            "name": "sessions_history",
+            "summaryChars": 117,
+            "summaryHash": "f5d45b76f11a8ac63cc45d456fb6f675f0b1a2e191feb9671924cb5830058f03",
+            "schemaChars": 0,
+            "schemaHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+            "propertiesCount": null
+          },
+          {
+            "name": "sessions_send",
+            "summaryChars": 224,
+            "summaryHash": "56fd935fc97400f8c60b16ae58268660a2d84d8014a60abed515576c45a6f307",
+            "schemaChars": 0,
+            "schemaHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+            "propertiesCount": null
+          },
+          {
+            "name": "sessions_spawn",
+            "summaryChars": 332,
+            "summaryHash": "5ced554d0c09b9c71fa003139eca7871bbfdc0917a323fc17af2a9faec46c5b7",
+            "schemaChars": 0,
+            "schemaHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+            "propertiesCount": null
+          },
+          {
+            "name": "sessions_yield",
+            "summaryChars": 79,
+            "summaryHash": "f3782fc41c1522657e1d3494f486a2df998fed38a6b89dcf7f6934fb41424320",
+            "schemaChars": 60,
+            "schemaHash": "d803b8cd6aef950bd59c7467fe8ce4d612d0730f5b0270a521b792f7ef6e4550",
+            "propertiesCount": 1
+          },
+          {
+            "name": "subagents",
+            "summaryChars": 132,
+            "summaryHash": "1c2ffd38549c0444b118d43736fc4b875ea1aaabc446bbf8bc1fc4ee9180cca4",
+            "schemaChars": 0,
+            "schemaHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+            "propertiesCount": null
+          },
+          {
+            "name": "session_status",
+            "summaryChars": 278,
+            "summaryHash": "71177e543dc6235bad4b1a26761995681dcec27ab58dcb4f4f8a7fc9a7b2b5aa",
+            "schemaChars": 0,
+            "schemaHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+            "propertiesCount": null
+          },
+          {
+            "name": "web_search",
+            "summaryChars": 65,
+            "summaryHash": "b38e9b3c079beaa988d3c576303660b91a55c2e72f56351da04160529173273f",
+            "schemaChars": 0,
+            "schemaHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+            "propertiesCount": null
+          },
+          {
+            "name": "web_fetch",
+            "summaryChars": 93,
+            "summaryHash": "8875afbb51bd63673e5e6836ca31eeda73914a464862665cd73b346e28d28fd5",
+            "schemaChars": 0,
+            "schemaHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+            "propertiesCount": null
+          },
+          {
+            "name": "image",
+            "summaryChars": 169,
+            "summaryHash": "a46820ca8952445d3663a8908bfa5d3adddff5b53d18b9d8e9eed8f9e593b494",
+            "schemaChars": 0,
+            "schemaHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+            "propertiesCount": null
+          },
+          {
+            "name": "memory_search",
+            "summaryChars": 605,
+            "summaryHash": "0f918d28864d3682ae77731f149273997c84773592a466b18c7cd0121b599a05",
+            "schemaChars": 0,
+            "schemaHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+            "propertiesCount": null
+          },
+          {
+            "name": "memory_get",
+            "summaryChars": 239,
+            "summaryHash": "bff1141a3da31a345c550337417efc9ace4da2909004606c727c59ca1a294495",
+            "schemaChars": 0,
+            "schemaHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+            "propertiesCount": null
+          }
+        ]
+      }
+    },
+    "inputTokens": 772,
+    "outputTokens": 392,
+    "cacheRead": 70016,
+    "cacheWrite": 0,
+    "totalTokens": 70788,
+    "totalTokensFresh": true,
+    "authProfileOverride": "openai:default",
+    "authProfileOverrideSource": "auto",
+    "authProfileOverrideCompactionCount": 0,
+    "endedAt": 1782662103092,
+    "runtimeMs": 68531
+  },
+  "agent:main:telegram:direct:6674189228": {
+    "sessionId": "6a8473e4-9a0b-4ab1-ad38-502f53b7d315",
+    "updatedAt": 1782661394591,
+    "sessionStartedAt": 1782660329286,
+    "lastInteractionAt": 1782661387889,
+    "systemSent": true,
+    "abortedLastRun": false,
+    "usageFamilyKey": "agent:main:telegram:direct:6674189228",
+    "usageFamilySessionIds": [
+      "ca42a9ea-d79e-40a9-86c1-82a3472a28fd",
+      "6a8473e4-9a0b-4ab1-ad38-502f53b7d315"
+    ],
+    "chatType": "direct",
+    "route": {
+      "channel": "telegram",
+      "accountId": "default",
+      "target": {
+        "to": "telegram:6674189228"
+      }
+    },
+    "deliveryContext": {
+      "channel": "telegram",
+      "to": "telegram:6674189228",
+      "accountId": "default"
+    },
+    "lastChannel": "telegram",
+    "lastTo": "telegram:6674189228",
+    "lastAccountId": "default",
+    "origin": {
+      "label": "telegram:6674189228",
+      "provider": "telegram",
+      "surface": "telegram",
+      "chatType": "direct",
+      "from": "telegram:6674189228",
+      "to": "telegram:6674189228",
+      "accountId": "default"
+    },
+    "sessionFile": "/home/openclaw/.openclaw/agents/main/sessions/6a8473e4-9a0b-4ab1-ad38-502f53b7d315.jsonl",
+    "compactionCount": 0,
+    "skillsSnapshot": {
+      "skills": [
+        {
+          "name": "browser-automation"
+        },
+        {
+          "name": "canvas"
+        },
+        {
+          "name": "diagram-maker"
+        },
+        {
+          "name": "healthcheck"
+        },
+        {
+          "name": "meme-maker",
+          "requiredEnv": []
+        },
+        {
+          "name": "node-connect"
+        },
+        {
+          "name": "node-inspect-debugger",
+          "requiredEnv": []
+        },
+        {
+          "name": "notion",
+          "primaryEnv": "NOTION_API_TOKEN",
+          "requiredEnv": []
+        },
+        {
+          "name": "openai-whisper-api",
+          "primaryEnv": "OPENAI_API_KEY",
+          "requiredEnv": [
+            "OPENAI_API_KEY"
+          ]
+        },
+        {
+          "name": "python-debugpy",
+          "requiredEnv": []
+        },
+        {
+          "name": "skill-creator"
+        },
+        {
+          "name": "spike"
+        },
+        {
+          "name": "taskflow"
+        },
+        {
+          "name": "taskflow-inbox-triage"
+        },
+        {
+          "name": "tmux",
+          "requiredEnv": []
+        },
+        {
+          "name": "weather",
+          "requiredEnv": []
+        }
+      ],
+      "version": 0,
+      "promptRef": {
+        "version": 1,
+        "algorithm": "sha256",
+        "hash": "375041d34d93f2c4081f685804fa7bd228a4e91bf9d74c7edef0099647aa6f71",
+        "bytes": 5055
+      }
+    },
+    "status": "done",
+    "startedAt": 1782661388103,
+    "modelProvider": "openai-codex",
+    "model": "gpt-5.4-mini",
+    "contextTokens": 272000,
+    "systemPromptReport": {
+      "source": "run",
+      "generatedAt": 1782661388161,
+      "sessionId": "6a8473e4-9a0b-4ab1-ad38-502f53b7d315",
+      "sessionKey": "agent:main:telegram:direct:6674189228",
+      "provider": "openai-codex",
+      "model": "gpt-5.4-mini",
+      "workspaceDir": "/home/openclaw/.openclaw/workspace",
+      "systemPrompt": {
+        "chars": 11830,
+        "projectContextChars": 0,
+        "nonProjectContextChars": 11830,
+        "hash": "653bece48459ea19d5e61bcc9567d3d2ccb0e0da10fc9afb7f27a678682550ee"
+      },
+      "injectedWorkspaceFiles": [
+        {
+          "name": "AGENTS.md",
+          "path": "/home/openclaw/.openclaw/workspace/AGENTS.md",
+          "missing": false,
+          "rawChars": 8048,
+          "injectedChars": 8048,
+          "truncated": false
+        },
+        {
+          "name": "SOUL.md",
+          "path": "/home/openclaw/.openclaw/workspace/SOUL.md",
+          "missing": false,
+          "rawChars": 4949,
+          "injectedChars": 4949,
+          "truncated": false
+        },
+        {
+          "name": "TOOLS.md",
+          "path": "/home/openclaw/.openclaw/workspace/TOOLS.md",
+          "missing": false,
+          "rawChars": 910,
+          "injectedChars": 910,
+          "truncated": false
+        },
+        {
+          "name": "IDENTITY.md",
+          "path": "/home/openclaw/.openclaw/workspace/IDENTITY.md",
+          "missing": false,
+          "rawChars": 693,
+          "injectedChars": 693,
+          "truncated": false
+        },
+        {
+          "name": "USER.md",
+          "path": "/home/openclaw/.openclaw/workspace/USER.md",
+          "missing": false,
+          "rawChars": 1976,
+          "injectedChars": 1976,
+          "truncated": false
+        },
+        {
+          "name": "HEARTBEAT.md",
+          "path": "/home/openclaw/.openclaw/workspace/HEARTBEAT.md",
+          "missing": false,
+          "rawChars": 151,
+          "injectedChars": 0,
+          "truncated": false
+        },
+        {
+          "name": "MEMORY.md",
+          "path": "/home/openclaw/.openclaw/workspace/MEMORY.md",
+          "missing": false,
+          "rawChars": 372,
+          "injectedChars": 0,
+          "truncated": false
+        }
+      ],
+      "skills": {
+        "promptChars": 5053,
+        "hash": "061e243d76f8cce1c5f18306e6e60c70e0381be67d3d98c3e6392b97b842a60e",
+        "entries": [
+          {
+            "name": "browser-automation",
+            "blockChars": 324
+          },
+          {
+            "name": "canvas",
+            "blockChars": 281
+          },
+          {
+            "name": "diagram-maker",
+            "blockChars": 284
+          },
+          {
+            "name": "healthcheck",
+            "blockChars": 296
+          },
+          {
+            "name": "meme-maker",
+            "blockChars": 269
+          },
+          {
+            "name": "node-connect",
+            "blockChars": 299
+          },
+          {
+            "name": "node-inspect-debugger",
+            "blockChars": 295
+          },
+          {
+            "name": "notion",
+            "blockChars": 290
+          },
+          {
+            "name": "openai-whisper-api",
+            "blockChars": 293
+          },
+          {
+            "name": "python-debugpy",
+            "blockChars": 283
+          },
+          {
+            "name": "skill-creator",
+            "blockChars": 277
+          },
+          {
+            "name": "spike",
+            "blockChars": 269
+          },
+          {
+            "name": "taskflow",
+            "blockChars": 299
+          },
+          {
+            "name": "taskflow-inbox-triage",
+            "blockChars": 309
+          },
+          {
+            "name": "tmux",
+            "blockChars": 287
+          },
+          {
+            "name": "weather",
+            "blockChars": 284
+          }
+        ]
+      },
+      "tools": {
+        "listChars": 0,
+        "schemaChars": 7580,
+        "entries": [
+          {
+            "name": "cron",
+            "summaryChars": 3610,
+            "summaryHash": "262e6a7b421538d13ca6d79fc14616de3ea0c24fde8b050d6fa1652fe991e5c5",
+            "schemaChars": 0,
+            "schemaHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+            "propertiesCount": null
+          },
+          {
+            "name": "message",
+            "summaryChars": 329,
+            "summaryHash": "5ee67e8d06b9f25874fbd74d5fce3eff56408239d2eced98f634b5ec36a0b2a9",
+            "schemaChars": 7520,
+            "schemaHash": "646b113ef1bd596647dafeda701e99fb711c2f1b465483984c9523f396c86374",
+            "propertiesCount": 113
+          },
+          {
+            "name": "image_generate",
+            "summaryChars": 392,
+            "summaryHash": "57b16a66f72edadb1640a608d9f2761fd8d237e124b275d16d74356df5d95c8b",
+            "schemaChars": 0,
+            "schemaHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+            "propertiesCount": null
+          },
+          {
+            "name": "video_generate",
+            "summaryChars": 231,
+            "summaryHash": "5687c06e790e0aa0dc7b14d72f33407b8c6443da755aaf7b68902253fb83cb3e",
+            "schemaChars": 0,
+            "schemaHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+            "propertiesCount": null
+          },
+          {
+            "name": "sessions_list",
+            "summaryChars": 135,
+            "summaryHash": "c7e411ae02e3adff5504aaee48f02d262a8abb9152558a3172aae289e3b05faf",
+            "schemaChars": 0,
+            "schemaHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+            "propertiesCount": null
+          },
+          {
+            "name": "sessions_history",
+            "summaryChars": 117,
+            "summaryHash": "f5d45b76f11a8ac63cc45d456fb6f675f0b1a2e191feb9671924cb5830058f03",
+            "schemaChars": 0,
+            "schemaHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+            "propertiesCount": null
+          },
+          {
+            "name": "sessions_send",
+            "summaryChars": 224,
+            "summaryHash": "56fd935fc97400f8c60b16ae58268660a2d84d8014a60abed515576c45a6f307",
+            "schemaChars": 0,
+            "schemaHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+            "propertiesCount": null
+          },
+          {
+            "name": "sessions_spawn",
+            "summaryChars": 332,
+            "summaryHash": "5ced554d0c09b9c71fa003139eca7871bbfdc0917a323fc17af2a9faec46c5b7",
+            "schemaChars": 0,
+            "schemaHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+            "propertiesCount": null
+          },
+          {
+            "name": "sessions_yield",
+            "summaryChars": 79,
+            "summaryHash": "f3782fc41c1522657e1d3494f486a2df998fed38a6b89dcf7f6934fb41424320",
+            "schemaChars": 60,
+            "schemaHash": "d803b8cd6aef950bd59c7467fe8ce4d612d0730f5b0270a521b792f7ef6e4550",
+            "propertiesCount": 1
+          },
+          {
+            "name": "subagents",
+            "summaryChars": 132,
+            "summaryHash": "1c2ffd38549c0444b118d43736fc4b875ea1aaabc446bbf8bc1fc4ee9180cca4",
+            "schemaChars": 0,
+            "schemaHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+            "propertiesCount": null
+          },
+          {
+            "name": "session_status",
+            "summaryChars": 278,
+            "summaryHash": "71177e543dc6235bad4b1a26761995681dcec27ab58dcb4f4f8a7fc9a7b2b5aa",
+            "schemaChars": 0,
+            "schemaHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+            "propertiesCount": null
+          },
+          {
+            "name": "web_search",
+            "summaryChars": 65,
+            "summaryHash": "b38e9b3c079beaa988d3c576303660b91a55c2e72f56351da04160529173273f",
+            "schemaChars": 0,
+            "schemaHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+            "propertiesCount": null
+          },
+          {
+            "name": "web_fetch",
+            "summaryChars": 93,
+            "summaryHash": "8875afbb51bd63673e5e6836ca31eeda73914a464862665cd73b346e28d28fd5",
+            "schemaChars": 0,
+            "schemaHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+            "propertiesCount": null
+          },
+          {
+            "name": "image",
+            "summaryChars": 169,
+            "summaryHash": "a46820ca8952445d3663a8908bfa5d3adddff5b53d18b9d8e9eed8f9e593b494",
+            "schemaChars": 0,
+            "schemaHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+            "propertiesCount": null
+          },
+          {
+            "name": "memory_search",
+            "summaryChars": 605,
+            "summaryHash": "0f918d28864d3682ae77731f149273997c84773592a466b18c7cd0121b599a05",
+            "schemaChars": 0,
+            "schemaHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+            "propertiesCount": null
+          },
+          {
+            "name": "memory_get",
+            "summaryChars": 239,
+            "summaryHash": "bff1141a3da31a345c550337417efc9ace4da2909004606c727c59ca1a294495",
+            "schemaChars": 0,
+            "schemaHash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+            "propertiesCount": null
+          }
+        ]
+      }
+    },
+    "inputTokens": 334,
+    "outputTokens": 4,
+    "cacheRead": 23424,
+    "cacheWrite": 0,
+    "totalTokens": 23758,
+    "totalTokensFresh": true,
+    "authProfileOverride": "openai:default",
+    "authProfileOverrideSource": "auto",
+    "authProfileOverrideCompactionCount": 0,
+    "endedAt": 1782661394552,
+    "runtimeMs": 6449
+  }
+}
