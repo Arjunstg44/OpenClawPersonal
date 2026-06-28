@@ -57,6 +57,15 @@ update-check.json
 miniconda3/
 .vscode-server/
 
+# Deeply nested agent sessions, tracking records, and tool catalogs
+**/sessions/
+**/*.trajectory.jsonl
+**/*.jsonl
+
+# Specific OpenClaw credential cache files
+**/auth.json
+.openclaw/agents/main/agent/plugins/openai/catalog.json
+
 # Agent runtime: session/conversation logs and caches (keep workspace/memory/*.md instead)
 agents/*/sessions/
 **/*.usage-cost-cache.json
