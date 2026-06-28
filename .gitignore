@@ -63,7 +63,7 @@ miniconda3/
 **/*.jsonl
 
 # Specific OpenClaw credential cache files
-**/auth.json
+**/auth*.json
 .openclaw/agents/main/agent/plugins/openai/catalog.json
 
 # Agent runtime: session/conversation logs and caches (keep workspace/memory/*.md instead)
